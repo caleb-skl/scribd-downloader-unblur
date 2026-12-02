@@ -33,7 +33,7 @@ Click one of the links below—your userscript manager will automatically open a
 * 👉 **[Install from GitHub (Direct One-Click)](https://github.com/YOUR_GITHUB_USERNAME/scribd-downloader-unblur/raw/main/scribd-downloader.user.js)**
 * 👉 **[Install from Greasy Fork](https://greasyfork.org/en/scripts/600844-scribd-downloader-unblur)**
 
-*(Manual option: Open [`scribd-downloader.user.js`](scribd-downloader.user.js), copy all the code, open Tampermonkey -> **Create a new script**, paste it in, and press `Ctrl + S` to save.)*
+*(Manual option: Open [`JSCode.user.js`](JSCode.user.js), copy all the code, open Tampermonkey -> **Create a new script**, paste it in, and press `Ctrl + S` to save.)*
 
 ---
 
